@@ -44,7 +44,7 @@ Navigate to [http://127.0.0.1:8000](http://127.0.0.1:8000) (or whatever link is 
 
 You can now login with your superuser username and password.
 
-Before you can start labelling transcripts you must setup a new schema, see [Setup Schema](https://github.com/robertpsoane/antelope/wiki/Setup-Schema) for more details.
+Before you can start labelling transcripts you must setup a new schema, see [schema management](https://github.com/robertpsoane/antelope/wiki/Administrator-Manual#schema-management) for more details.
 
 # Server Installation
 Antelope is powered by Django, with a React frontend.  In order to run Antelope from a server, the server must have an installation of Python 3.9.
