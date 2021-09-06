@@ -34,7 +34,27 @@ Please note that once a label has been added it cannot be removed without resett
 
 ## Graphical Schema Setup
 The `New Class` button brings up a form to add a new labelling class.  From here a class can be added.
-![Add class modal.](https://raw.githubusercontent.com/wiki/robertpsoane/antelope/images/add_class.png)
-## Schema Upload
 
+![Add class modal.](https://raw.githubusercontent.com/wiki/robertpsoane/antelope/images/add_class.png)
+
+## Schema Upload
+```
+{
+  "schema": [
+    {
+      "name": "[Name Goes Here]",
+      "short": "NGH",
+      "description": "The name goes in the name field, an acronym of 3 letters in the acronym, and the description here.  Put the levels in the levels field as below.",
+      "levels": [-1, 0, 1]
+    },
+    {
+      "name": "Put as many as you like!",
+      "short": "PAL",
+      "description": "Put as many of these structures as you like, one for each class",
+      "levels": [-1, 0, 1]
+    }
+  ]
+}
+
+```
 # Model Management
