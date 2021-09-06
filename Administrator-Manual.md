@@ -23,7 +23,9 @@ The default user is a 'normal' user; they are not an administrator.  To set a us
 
 # Schema Management
 Schemas can be added from the `Settings > Labels` page within the admin panel, and pressing either the `New Class` or `Upload Schema` button.
+
 ![Add new label to schema.](https://raw.githubusercontent.com/wiki/robertpsoane/antelope/images/new_class_upload.png)
+
 There are two methods to add schemas:
 * Labels can be added individually via the web interface
 * Entire schemas can be uploaded in JSON format.
