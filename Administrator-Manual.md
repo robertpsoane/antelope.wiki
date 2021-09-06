@@ -38,6 +38,8 @@ The `New Class` button brings up a form to add a new labelling class.  From here
 ![Add class modal.](https://raw.githubusercontent.com/wiki/robertpsoane/antelope/images/add_class.png)
 
 ## Schema Upload
+To upload a schema in one go press the `Upload Schema` button, and upload a JSON containing the schema of the structure described below:
+
 ```
 {
   "schema": [
