@@ -60,3 +60,8 @@ To upload a schema in one go press the `Upload Schema` button, and upload a JSON
 
 ```
 # Model Management
+The model can be managed via the `Model` button in the Admin Settings.  From here the following can be changed:
+* **Retrain Rate** - Number of turns labelled between retrains of the model. 
+* **Batch Size** - How many turns are labelled at a time.  If Antelope is being run on a personal computer, should be set to 1, otherwise should be set to balance server load with inconvenience of high batch size.  Note that a batch is only saved once the entire batch has been labelled.
+* **Models (if implemented)** - Which ML backend to use. Currently only one ML backend is implemented.
+* **Model Parameters** - The parameters for the ML backend.
