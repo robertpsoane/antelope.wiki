@@ -25,6 +25,12 @@ You should see _(venv)_ at the start of your command prompt. (To deactivate the 
 ```
 pip install -r requirements.txt
 ```
+### Migrations
+Before Antelope can be run, you must 'migrate' the database.  To do this, run:
+```
+python manage.py migrate
+```
+This may take a while; this command will also cause Antelope to download the required language models from the Tensorflow website.
 ### Setup super user
 Once the virtual environment is running, you must set-up the superuser.  The superuser is an administrator and can be used to manage users, setup schemas, and setup models.
 Run the following:
