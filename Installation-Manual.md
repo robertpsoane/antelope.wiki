@@ -3,7 +3,10 @@
 ## Requirements
 To run Antelope you need the following:
 * Python 3.9.  This can be installed from the [the python website](https://www.python.org/).
-* Antelope.  This can be downloaded from this repository.
+* Antelope.  This can be downloaded from this repository, or via the following command:
+```
+git clone https://github.com/robertpsoane/antelope
+```
 
 ## Setup
 Once the requirements are satisfied, navigate into the root Antelope directory and complete the following:
